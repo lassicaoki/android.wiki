@@ -9,6 +9,8 @@ Welcome to the android wiki!
     * http://andro.hatenablog.com/entry/2014/11/19/183146
 * Hello world表示
   * https://akira-watson.com/android/helloworld.html
+* 実行時エラー
+  * http://qiita.com/rsuzuki/items/4a2d303bb57c790d5474
 
 ## Git
 * インストール
