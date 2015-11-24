@@ -11,6 +11,8 @@ Welcome to the android wiki!
   * https://akira-watson.com/android/helloworld.html
 * 実行時エラー
   * http://qiita.com/rsuzuki/items/4a2d303bb57c790d5474
+* BIOS 設定
+  * http://ameblo.jp/hunnyjams/entry-11947648966.html
 
 ## Git
 * インストール
