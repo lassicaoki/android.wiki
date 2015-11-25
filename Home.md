@@ -17,3 +17,6 @@ Welcome to the android wiki!
 ## Git
 * インストール
   * https://git-scm.com/download/win
+* 設定
+  * http://d.hatena.ne.jp/wats/20100915/1284478558
+  * http://qiita.com/peccul/items/90dd469e2f72babbc106
