@@ -1,4 +1,4 @@
 Welcome to the android wiki!
 
-* [[桜プロジェクト]]
+* [[プロジェクトA]]
 * [[Android Studio / git]]
